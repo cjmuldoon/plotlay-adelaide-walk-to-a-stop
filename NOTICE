@@ -1,0 +1,20 @@
+A walk to a stop in Adelaide. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Stops: derived from the Adelaide Metro General Transit Feed, Department for Infrastructure and Transport, Data.SA,
+  Creative Commons Attribution 4.0.
+  Residents and areas: based on Australian Bureau of Statistics data, 2021 Census Mesh Block Counts and ASGS Edition 3
+  mesh blocks, SA1s and SA2s, Creative Commons Attribution 4.0.
+  The walks (data/geometry/walk_15min.geojson, walk_10min.geojson) are derived from OpenStreetMap, (c) OpenStreetMap
+  contributors, and are made available under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+  The people within each walk (the tables and sa1.geojson) are worked out from them; credit OpenStreetMap with them.
+  Everything else made here is shared under CC BY 4.0 (LICENSE-DATA). Please credit:
+  "Adelaide Metro GTFS, DIT (CC BY 4.0); ABS (CC BY 4.0); (c) OpenStreetMap contributors (ODbL); Plotlay".
+  Not endorsed by the Department for Infrastructure and Transport or the ABS.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0. Keep this credit with them: "Plotlay (getplotlay.com). Stops: Adelaide Metro GTFS,
+  CC BY 4.0. Residents: ABS, CC BY 4.0. Streets and base map: (c) OpenStreetMap contributors, ODbL, Protomaps."
+
+CODE (scripts/)
+  MIT License (LICENSE).

@@ -1,0 +1,223 @@
+{
+ "date": "2027-02-17",
+ "from": "06:00",
+ "to": "14:00",
+ "feed": {
+  "name": "Adelaide Metro",
+  "publisher": "Adelaide Metro",
+  "url": "https://data.sa.gov.au/data/dataset/https-gtfs-adelaidemetro-com-au",
+  "licence": "CC BY 4.0",
+  "version": "1729",
+  "start": "20261211",
+  "end": "20270409"
+ },
+ "stops": {
+  "train": 89,
+  "tram": 32,
+  "bus": 4258
+ },
+ "stops_total": 4379,
+ "platforms": 7360,
+ "left_out": {
+  "school": 225,
+  "demand": 2,
+  "modes": 1
+ },
+ "sa1": 3219,
+ "walks": {
+  "10": {
+   "minutes": 10,
+   "walk_m": 800,
+   "kmh": 4.8,
+   "people_total": 1386882,
+   "groups": [
+    {
+     "group": "Train",
+     "key": "TRAIN",
+     "label": "Train: 139,000 people",
+     "colour": "#f28c00",
+     "points": 89,
+     "reached_points": 89,
+     "street_km": 2093.8,
+     "area_km2": 53.66,
+     "people": 139445,
+     "people_rounded": 139000,
+     "people_pct": 10.1
+    },
+    {
+     "group": "Tram",
+     "key": "TRAM",
+     "label": "Tram: 44,000 people",
+     "colour": "#f2c200",
+     "points": 32,
+     "reached_points": 32,
+     "street_km": 618,
+     "area_km2": 14.36,
+     "people": 44469,
+     "people_rounded": 44000,
+     "people_pct": 3.2
+    },
+    {
+     "group": "Bus",
+     "key": "BUS",
+     "label": "Bus: 1,277,000 people",
+     "colour": "#3d8fe0",
+     "points": 4258,
+     "reached_points": 4257,
+     "street_km": 16473.1,
+     "area_km2": 475.28,
+     "people": 1276650,
+     "people_rounded": 1277000,
+     "people_pct": 92.1
+    }
+   ],
+   "all": {
+    "group": "All three together",
+    "key": "ALL",
+    "label": "All three together: 1,282,000 people",
+    "colour": "#8d939c",
+    "points": 4379,
+    "reached_points": 4378,
+    "street_km": 16563.5,
+    "area_km2": 478.12,
+    "people": 1281655,
+    "people_rounded": 1282000,
+    "people_pct": 92.4
+   },
+   "headline": "1,282,000 of 1,387,000 people (92.4%) live within a 10-minute walk of at least one.",
+   "stops_words": "4,379 stops (Train 89, Tram 32, Bus 4,258) served on 2027-02-17 between 06:00 and 14:00. A stop served by several modes is a point for each.",
+   "area_columns": [
+    {
+     "group": "All three together",
+     "pct": "all_10min_pct",
+     "people": "all_10min_people"
+    },
+    {
+     "group": "Bus",
+     "pct": "bus_10min_pct",
+     "people": "bus_10min_people"
+    },
+    {
+     "group": "Train",
+     "pct": "train_10min_pct",
+     "people": "train_10min_people"
+    },
+    {
+     "group": "Tram",
+     "pct": "tram_10min_pct",
+     "people": "tram_10min_people"
+    }
+   ],
+   "rail": {
+    "group": "Both together",
+    "key": "ALL",
+    "label": "Both together: 176,000 people",
+    "colour": "#8d939c",
+    "points": 121,
+    "reached_points": 121,
+    "street_km": 2576.6,
+    "area_km2": 64.82,
+    "people": 175905,
+    "people_rounded": 176000,
+    "people_pct": 12.7
+   }
+  },
+  "15": {
+   "minutes": 15,
+   "walk_m": 1200,
+   "kmh": 4.8,
+   "people_total": 1386882,
+   "groups": [
+    {
+     "group": "Train",
+     "key": "TRAIN",
+     "label": "Train: 257,000 people",
+     "colour": "#f28c00",
+     "points": 89,
+     "reached_points": 89,
+     "street_km": 3803.2,
+     "area_km2": 98.03,
+     "people": 256718,
+     "people_rounded": 257000,
+     "people_pct": 18.5
+    },
+    {
+     "group": "Tram",
+     "key": "TRAM",
+     "label": "Tram: 70,000 people",
+     "colour": "#f2c200",
+     "points": 32,
+     "reached_points": 32,
+     "street_km": 949.1,
+     "area_km2": 22.65,
+     "people": 69847,
+     "people_rounded": 70000,
+     "people_pct": 5
+    },
+    {
+     "group": "Bus",
+     "key": "BUS",
+     "label": "Bus: 1,324,000 people",
+     "colour": "#3d8fe0",
+     "points": 4258,
+     "reached_points": 4257,
+     "street_km": 17681.1,
+     "area_km2": 520.38,
+     "people": 1323948,
+     "people_rounded": 1324000,
+     "people_pct": 95.5
+    }
+   ],
+   "all": {
+    "group": "All three together",
+    "key": "ALL",
+    "label": "All three together: 1,327,000 people",
+    "colour": "#8d939c",
+    "points": 4379,
+    "reached_points": 4378,
+    "street_km": 17745.3,
+    "area_km2": 522.76,
+    "people": 1326881,
+    "people_rounded": 1327000,
+    "people_pct": 95.7
+   },
+   "headline": "1,327,000 of 1,387,000 people (95.7%) live within a 15-minute walk of at least one.",
+   "stops_words": "4,379 stops (Train 89, Tram 32, Bus 4,258) served on 2027-02-17 between 06:00 and 14:00. A stop served by several modes is a point for each.",
+   "area_columns": [
+    {
+     "group": "All three together",
+     "pct": "all_15min_pct",
+     "people": "all_15min_people"
+    },
+    {
+     "group": "Bus",
+     "pct": "bus_15min_pct",
+     "people": "bus_15min_people"
+    },
+    {
+     "group": "Train",
+     "pct": "train_15min_pct",
+     "people": "train_15min_people"
+    },
+    {
+     "group": "Tram",
+     "pct": "tram_15min_pct",
+     "people": "tram_15min_people"
+    }
+   ],
+   "rail": {
+    "group": "Both together",
+    "key": "ALL",
+    "label": "Both together: 305,000 people",
+    "colour": "#8d939c",
+    "points": 121,
+    "reached_points": 121,
+    "street_km": 4387.2,
+    "area_km2": 112.14,
+    "people": 304602,
+    "people_rounded": 305000,
+    "people_pct": 22
+   }
+  }
+ }
+}
