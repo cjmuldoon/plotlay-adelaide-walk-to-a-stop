@@ -22,7 +22,7 @@ People are rounded to the nearest thousand; the exact estimates are in [`data/ta
 
 ![The share of Greater Adelaide's residents within a 15-minute walk of each network](visuals/chart-networks.jpg)
 
-![The inner suburbs: the train stations' walks in orange, the tram's in yellow, over the buses' in blue](visuals/app-inner.jpg)
+![The inner suburbs: the train stations' walks in orange, the tram's in green, over the buses' in blue](visuals/app-inner.jpg)
 
 ![Plotlay's map picture of the walks by network, with the big number](visuals/picture_16x9.jpg)
 
