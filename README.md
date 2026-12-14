@@ -2,7 +2,7 @@
 
 How many people in Greater Adelaide live within a 15-minute walk of a train station, a tram stop, a bus stop, or any of them. **Live version, with the video:** [getplotlay.com/showcase/adelaide-walk-to-a-stop](https://www.getplotlay.com/showcase/adelaide-walk-to-a-stop/)
 
-![The 15-minute walks from Adelaide Metro's train stations, tram stops and bus stops over Greater Adelaide, in Plotlay](visuals/hero_16x9.jpg)
+![Every street within a 15-minute walk of Adelaide Metro's train stations, tram stops and bus stops, drawn as lines in Plotlay](visuals/hero_16x9.jpg)
 
 [![Open in Plotlay](https://img.shields.io/badge/Open_in-Plotlay-1d4f91)](https://app.plotlay.io/?example=adelaide-walk-to-a-stop&as=client)
 
@@ -22,7 +22,7 @@ People are rounded to the nearest thousand; the exact estimates are in [`data/ta
 
 ![The share of Greater Adelaide's residents within a 15-minute walk of each network](visuals/chart-networks.jpg)
 
-![The inner suburbs: the train stations' walks in orange, the tram's in green, over the buses' in blue](visuals/app-inner.jpg)
+![The inner suburbs: streets within the train stations' walks in orange, the tram's in green, over the buses' in blue](visuals/app-inner.jpg)
 
 ![Plotlay's map picture of the walks by network, with the big number](visuals/picture_16x9.jpg)
 
